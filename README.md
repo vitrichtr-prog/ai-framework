@@ -1,7 +1,8 @@
 # ai-framework
 My personal AI-framework and my knowledge base
 
-=============================================================================================================================================================
+=========================================================================
+
 AI Framework
 Osobní produktivitní framework pro práci s podporou umělé inteligence. Jednotný AI framework a znalostní báze (knowledge base) navržená pro použití s nástroji jako Cursor a Claude. Tento framework slouží jako šablona pro účastníky kurzu.
 
